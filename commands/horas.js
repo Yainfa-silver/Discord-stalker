@@ -2,7 +2,7 @@ const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
 
 module.exports = {
   data: new SlashCommandBuilder()
-    .setName('horas')
+    .setName('jdj')
     .setDescription('Muestra tus horas totales de conexion')
     .addUserOption(option =>
       option.setName('usuario')
